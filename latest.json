@@ -1,21 +1,21 @@
 {
   "android": {
-    "sha256": "9e44894737113af5b80effc6ca8b45439422546930804001d004b10751235b01",
-    "size": 58682749,
-    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.3/HomiNet_3.4.3_android_arm64.apk"
+    "sha256": "813d358f06731f39f477d020e9395b2034d85c5e29ca95f0d0cae833f075d899",
+    "size": 58771624,
+    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.4/HomiNet_3.4.4_android_arm64.apk"
   },
   "android_arm32": {
-    "sha256": "209095f338e8dafe00683c3bf0c0f1753f970ed695e7c1461d51bb8ea9659c58",
-    "size": 58368672,
-    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.3/HomiNet_3.4.3_android_arm32.apk"
+    "sha256": "b7d157911c0050bb7a335ae64e35600ed264aa86601cf9f3cf67ae156a4c9e9c",
+    "size": 58422540,
+    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.4/HomiNet_3.4.4_android_arm32.apk"
   },
   "mandatory": false,
-  "notes": "حساب خانواده دیگر آفلاین نمی‌ماند؛ ساخت چند اکانت یکجا در یک پیام؛ لینک خرید و آیدی پشتیبانی قابل‌تغییر از پنل؛ بروزرسانی خودکار سرور هر ۲۴ ساعت؛ صفحه‌بندی لیست کاربران.",
-  "sig": "6117d63812ee0ecf5b7258efe719ad91083849b6430ff09eb85edc14e3fbbd5055f19c501df106c8e8b795209608d7c479ec13f2821ecb7382d3feb53fef9508",
-  "version": "3.4.3",
+  "notes": "تبدیل گروهی و انتخاب روش اسپوف، بهبود اتصال اولیه، عیب‌یابی اینترنت با هومی، اصلاح هشدار باتری شیائومی و راهنمای تکمیل‌شدهٔ VPS.",
+  "sig": "415454436d11638f24e2b2749d5573ed92ceb6f944b107b49291888b5616528d4830e6c77888ca8af62dc564a72836232848cd8df1b2a8451396868f7185f107",
+  "version": "3.4.4",
   "windows": {
-    "sha256": "16efb64eccef8dea7698904e04cefccbd1fa479bde7617943e6297d66fcfb2d1",
-    "size": 30401412,
-    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.3/HomiNet_3.4.3_x64-setup.exe"
+    "sha256": "bf774c419161eff489e4ccad613e36a9f92e9a2d3c056632e7e6c7e39b1003a5",
+    "size": 30399234,
+    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.4/HomiNet_3.4.4_x64-setup.exe"
   }
 }

@@ -10,12 +10,12 @@
     "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.4/HomiNet_3.4.4_android_arm32.apk"
   },
   "mandatory": false,
-  "notes": "تبدیل گروهی و انتخاب روش اسپوف، بهبود اتصال اولیه، عیب‌یابی اینترنت با هومی، اصلاح هشدار باتری شیائومی و راهنمای تکمیل‌شدهٔ VPS.",
-  "sig": "415454436d11638f24e2b2749d5573ed92ceb6f944b107b49291888b5616528d4830e6c77888ca8af62dc564a72836232848cd8df1b2a8451396868f7185f107",
+  "notes": "رفع هنگ ویندوز هنگام باز کردن تنظیمات و بررسی نسخه؛ تبدیل گروهی کانفیگ، بهبود اتصال اولیه، عیب‌یابی هومی و اصلاح هشدار باتری شیائومی.",
+  "sig": "9e699b278c762f84c42d4e06d3cb2b8d67056cf471bb5f030efe75e2c207ae951d281dc8e2df303873b7a9ee22a40e3aec32a3276b0e2cd77a8c391b9d978009",
   "version": "3.4.4",
   "windows": {
-    "sha256": "bf774c419161eff489e4ccad613e36a9f92e9a2d3c056632e7e6c7e39b1003a5",
-    "size": 30399234,
-    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.4/HomiNet_3.4.4_x64-setup.exe"
+    "sha256": "de1ada01f0adce0ae42d80196ddb12da77397ce78392caf728c47b78117bb260",
+    "size": 30421119,
+    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.4/HomiNet_3.4.4_Windows-settings-hotfix.exe"
   }
 }

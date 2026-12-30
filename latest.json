@@ -1,21 +1,21 @@
 {
   "android": {
-    "sha256": "813d358f06731f39f477d020e9395b2034d85c5e29ca95f0d0cae833f075d899",
-    "size": 58771624,
-    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.4/HomiNet_3.4.4_android_arm64.apk"
+    "sha256": "634fd7ede1251499908d0ffc3a2a79014f693126c23ae44819ceb6e3e607110c",
+    "size": 58815721,
+    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.5/HomiNet_3.4.5_android_arm64.apk"
   },
   "android_arm32": {
-    "sha256": "b7d157911c0050bb7a335ae64e35600ed264aa86601cf9f3cf67ae156a4c9e9c",
-    "size": 58422540,
-    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.4/HomiNet_3.4.4_android_arm32.apk"
+    "sha256": "173a446621a0a4345e8e454e4b179fd0d1a2767f04f290c565dc61d8a09d8c23",
+    "size": 58478300,
+    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.5/HomiNet_3.4.5_android_arm32.apk"
   },
   "mandatory": false,
-  "notes": "رفع هنگ ویندوز هنگام باز کردن تنظیمات و بررسی نسخه؛ تبدیل گروهی کانفیگ، بهبود اتصال اولیه، عیب‌یابی هومی و اصلاح هشدار باتری شیائومی.",
-  "sig": "9e699b278c762f84c42d4e06d3cb2b8d67056cf471bb5f030efe75e2c207ae951d281dc8e2df303873b7a9ee22a40e3aec32a3276b0e2cd77a8c391b9d978009",
-  "version": "3.4.4",
+  "notes": "- قفل کشور هنگام اتصال و تعویض سرور، خروجی کشور انتخابی بررسی می‌شود. در صورت نبود مسیر تأییدشده، برنامه کشور دیگری انتخاب نمی‌کند. در حالت قطع VPN ممکن است اینترنت عادی برقرار بماند.\n- اسپوف خودکار برای کانفیگ‌های سازگار کلادفلر پس از شکست مسیر عادی، برنامه روش‌های جایگزین و آی‌پی‌های موفق همان شبکه را امتحان می‌کند. در فهرست سرورها بخش «اسپوف» و آزمون HTTPS اضافه شده است.\n- دریافت سرور نمونه‌گیری از چند منبع برای NPVT و OpenVPN، منبع پشتیبان غیررسمی VPN Gate از AbolDev/vpngate-mirror و دسته‌بندی WireGuard بهبود یافته است.\n- ورود فایل لینک اشتراک متنی در فایل NPVTS هم شناسایی می‌شود. همهٔ قالب‌های اختصاصی پشتیبانی نمی‌شوند.\n- اندروید پایداری سرویس هنگام بستن برنامه از فهرست اخیر بهتر شده است.\n- DNS و دستیار هومی انتخاب سریع DNS و راهنمای رفع مشکل اتصال به‌روز شده‌اند.",
+  "sig": "470078ea9b07c318465008ed1c15ab618dafd03b0ad0e0c35e1b3a273209febdd8ef85fc4f7bfcb2141b9debde88a0321821711e2d7c74592829b7a61d9d7c0c",
+  "version": "3.4.5",
   "windows": {
-    "sha256": "de1ada01f0adce0ae42d80196ddb12da77397ce78392caf728c47b78117bb260",
-    "size": 30421119,
-    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.4/HomiNet_3.4.4_Windows-settings-hotfix.exe"
+    "sha256": "df116d454cc79a6da152fd687baa02dc5588826d7f53c904052f738a73bf76d2",
+    "size": 30471657,
+    "url": "https://github.com/amir2139/HomiNET/releases/download/v3.4.5/HomiNet_3.4.5_x64-setup.exe"
   }
 }
